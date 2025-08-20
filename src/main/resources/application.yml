@@ -1,0 +1,22 @@
+spring:
+main:
+web-application-type: none # No levanta servidor web; solo consola
+datasource:
+url: ${DB_URL:jdbc:postgresql://localhost:5432/literalura}
+username: ${DB_USER:literalura}
+password: ${DB_PASS:literalura}
+jpa:
+hibernate:
+ddl-auto: update
+properties:
+hibernate:
+format_sql: true
+output:
+ansi:
+enabled: ALWAYS
+
+
+logging:
+level:
+org.hibernate.SQL: warn
+com.alura.literalura: info
